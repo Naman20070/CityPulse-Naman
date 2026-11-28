@@ -18,7 +18,7 @@ number1 = int(number1)
 number2 = str(number2)
 number3 = int(number3)
 number4 = float(number4)
-number5 = str(number5)
+number5 = str(number5) 
 
 print(number2+number3)
 print(number2-number3)
